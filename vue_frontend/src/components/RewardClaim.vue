@@ -16,14 +16,7 @@ defineProps({
 const rewardStore = useRewardStore()
 
 </script>
-
 <template>
-  <div>
-    <a v-if="!rewardStore.isRedeemed(rewardId)"
-       @click="rewardStore.redeem(rewardId, points)"
-       class="btn btn-light">Redeem this Reward</a>
-    <a v-else
-       @click="rewardStore.unRedeem(rewardId, points)"
-       class="btn text-light btn-outline-dark">Un-redeem</a>
-  </div>
+    <div><a v-if="!rewardStore.isRedeemed(rewardId)" @click="rewardStore.redeem(rewardId, points)" class="btn btn-light" style="color: #76c351;">Redeem this Reward</a><a v-else @click="rewardStore.unRedeem(rewardId, points)" class="btn text-light btn-outline-dark">Un-redeem</a>
+    </div>
 </template>
